@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="362" viewBox="0 0 640 362">
+<style>.title{font:700 30px system-ui,sans-serif;fill:#fff}
+.verdict{font:600 19px system-ui,sans-serif;fill:#c9c2ff}
+.name{font:700 19px system-ui,sans-serif;fill:#fff}
+.label{font:14px system-ui,sans-serif;fill:#aaa}
+.score{font:15px ui-monospace,monospace;fill:#fff}
+.foot{font:13px system-ui,sans-serif;fill:#888}</style>
+<rect width="640" height="362" rx="16" fill="#141414"/>
+<text x="32" y="52" class="title">👻 Ghosted</text>
+<text x="32" y="86" class="verdict">Alex is doing the chasing, and Sam replies on geological time</text>
+<text x="32" y="114" class="label">27 messages · 2026-12-01 to 2026-12-11</text>
+<text x="32" y="150" class="name">Alex</text><rect x="32" y="162" width="520" height="14" rx="7" fill="#2a2a2a"/><rect x="32" y="162" width="348" height="14" rx="7" fill="#8b7bff"/><text x="566" y="174" class="score">67%</text><text x="32" y="202" class="label">starts 8 · double-texts 9 · median reply 5 min</text><text x="32" y="236" class="name">Sam</text><rect x="32" y="248" width="520" height="14" rx="7" fill="#2a2a2a"/><rect x="32" y="248" width="172" height="14" rx="7" fill="#8b7bff"/><text x="566" y="260" class="score">33%</text><text x="32" y="288" class="label">starts 2 · double-texts 0 · median reply 3.5 hrs</text>
+<text x="32" y="340" class="foot">Computed locally. Nothing uploaded, ever.</text>
+</svg>
